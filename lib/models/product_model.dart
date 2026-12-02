@@ -1,4 +1,4 @@
-class ProductModel {
+class Products {
   final String id;
   final String name;
   final String description;
@@ -16,7 +16,7 @@ class ProductModel {
   final List<String> sizes;
   final List<String> colors;
 
-  const ProductModel({
+  const Products({
     required this.id,
     required this.name,
     required this.description,

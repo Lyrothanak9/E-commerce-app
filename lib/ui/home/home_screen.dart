@@ -14,7 +14,8 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   final ProductRepository _repo = ProductRepository();
-  late List<ProductModel> _featured = [];
+  List<Products> _featured = [];
+  List<Products> _allProducts = [];
 
   @override
   void initState() {
@@ -24,14 +25,38 @@ class _HomeScreenState extends State<HomeScreen> {
 
   Future<void> _loadHome() async {
     final featured  = await _repo.getFeatured();
+    final all = await _repo.getAllProducts();
     if (!mounted) {
       return;
     }
     setState(() {
       _featured = featured;
+      _allProducts = all;
     });
-
   }
+
+  List<String> get _categories {
+    final categories = _allProducts.map((Products) => Products.category).toSet();
+    return categories.toList()..sort();
+  }
+
+  IconData _categoryIcon(String category) {
+    return switch (category) {
+      'Shoes' => Icons.directions_run,
+      'Clothing' => Icons.checkroom,
+      'Watches' => Icons.watch,
+      'Bags' => Icons.backpack,
+      'Electronics' => Icons.headphones,
+      'Accessories' => Icons.diamond,
+      'Beauty' => Icons.spa,
+      'Home' => Icons.home,
+      'Sports' => Icons.fitness_center,
+      _ => Icons.category,
+    };
+  }
+
+
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -42,6 +67,8 @@ class _HomeScreenState extends State<HomeScreen> {
             _buildHeader(),
             SizedBox(height: 16,),
             _buildSearchBar(context),
+            SizedBox(height: 20,),
+            _buildCategories(),
             SizedBox(height: 20,),
             _buildFeaturedSection(),
           ],
@@ -160,6 +187,49 @@ class _HomeScreenState extends State<HomeScreen> {
               },
             ),
           ),
+      ],
+    );
+  }
+
+  Widget _buildCategories() {
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.start,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Text(
+          "Categories",
+          style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
+        ),
+        const SizedBox(height: 12),
+        SizedBox(
+          height: 42,
+          child: ListView.separated(
+            separatorBuilder: (_, index) {
+              return const SizedBox(width: 10);
+            },
+            scrollDirection: Axis.horizontal,
+            itemCount: _categories.length,
+            itemBuilder: (context, index) {
+              return ActionChip(
+                onPressed: () {},
+                avatar: Icon(
+                  _categoryIcon(_categories[index]),
+                  color: Theme.of(context).primaryColor,
+                  size: 18,
+                ),
+                label: Text(
+                  _categories.elementAt(index),
+                  style: const TextStyle(fontWeight: FontWeight.w700),
+                ),
+                backgroundColor: Colors.grey.shade100,
+                side: BorderSide.none,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(14),
+                ),
+              );
+            },
+          ),
+        ),
       ],
     );
   }

@@ -1,7 +1,7 @@
 import '../models/product_model.dart';
 
-final List<ProductModel> dummyProducts = [
-  const ProductModel(
+final List<Products> dummyProducts = [
+  const Products(
     id: 'p1',
     name: 'Nike Running Shoes',
     description: 'Comfortable Nike shoes for running and casual wear.',
@@ -19,7 +19,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43'],
     colors: ['Red', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p2',
     name: 'Adidas Ultraboost',
     description: 'Responsive cushioned running sneakers for daily training.',
@@ -37,7 +37,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43', '44'],
     colors: ['White', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p3',
     name: 'Puma RS-X Sneaker',
     description: 'Chunky retro-inspired street sneakers with bold colorways.',
@@ -55,7 +55,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['39', '40', '41', '42'],
     colors: ['Green', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p4',
     name: 'Classic White Leather Sneaker',
     description: 'Minimalist low-top leather sneakers for everyday outfits.',
@@ -73,7 +73,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['38', '39', '40', '41', '42'],
     colors: ['White', 'Brown'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p5',
     name: 'Converse Chuck Taylor High',
     description: 'Timeless canvas high-top sneakers with vulcanized rubber sole.',
@@ -91,7 +91,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['37', '38', '39', '40', '41', '42'],
     colors: ['Black', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p6',
     name: 'New Balance 574 Classic',
     description: 'Suede and mesh lifestyle sneaker with ENCAP midsole cushioning.',
@@ -109,7 +109,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43'],
     colors: ['Grey', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p7',
     name: 'Air Jordan 1 Retro',
     description: 'Iconic basketball high-top with premium leather overlays.',
@@ -127,7 +127,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43', '44'],
     colors: ['Red', 'Black', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p8',
     name: 'Vans Old Skool',
     description: 'Classic skate shoe with signature side stripe and waffle outsole.',
@@ -145,7 +145,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['38', '39', '40', '41', '42'],
     colors: ['Yellow', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p9',
     name: 'Trail Running Grip Shoe',
     description: 'Rugged outdoor running shoe built for uneven terrain.',
@@ -163,7 +163,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['36', '37', '38', '39', '40'],
     colors: ['Pink', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p10',
     name: 'Leather Chelsea Boots',
     description: 'Sleek slip-on leather ankle boots with elastic side panels.',
@@ -181,7 +181,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43', '44'],
     colors: ['Brown', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p11',
     name: 'Essential Cotton T-Shirt',
     description: 'Soft breathable 100% cotton crew neck t-shirt.',
@@ -199,7 +199,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['White', 'Black', 'Grey'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p12',
     name: 'Oversized Street Hoodie',
     description: 'Heavyweight fleece pullover hoodie with kangaroo pocket.',
@@ -217,7 +217,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Black', 'Beige'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p13',
     name: 'Classic Blue Denim Jacket',
     description: 'Durable washed denim trucker jacket with button closure.',
@@ -235,7 +235,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Blue', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p14',
     name: 'Slim Fit Chino Pants',
     description: 'Stretch cotton chinos suitable for office and casual wear.',
@@ -253,7 +253,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['30', '32', '34', '36'],
     colors: ['Khaki', 'Navy', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p15',
     name: 'Floral Summer Midi Dress',
     description: 'Lightweight breezy midi dress with floral print.',
@@ -271,7 +271,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['XS', 'S', 'M', 'L'],
     colors: ['Red', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p16',
     name: 'Black Leather Biker Jacket',
     description: 'Edgy faux-leather moto jacket with silver zip hardware.',
@@ -289,7 +289,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p17',
     name: 'Ribbed Knit Sweater',
     description: 'Warm wool-blend crewneck sweater for cool weather.',
@@ -307,7 +307,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['XS', 'S', 'M', 'L'],
     colors: ['Cream', 'Brown', 'Olive'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p18',
     name: 'Oxford Button-Down Shirt',
     description: 'Crisp tailored Oxford shirt for smart-casual styling.',
@@ -325,7 +325,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['White', 'Light Blue'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p19',
     name: 'High-Waist Straight Jeans',
     description: 'Vintage-wash rigid denim jeans with relaxed straight leg.',
@@ -343,7 +343,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['26', '28', '30', '32'],
     colors: ['Blue', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p20',
     name: 'Athletic Training Shorts',
     description: 'Quick-dry moisture-wicking shorts with zippered side pockets.',
@@ -361,7 +361,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Black', 'Grey', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p21',
     name: 'Minimalist Analog Watch',
     description: 'Ultra-thin stainless steel watch with leather strap.',
@@ -379,7 +379,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['36mm', '40mm'],
     colors: ['White', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p22',
     name: 'Chronograph Steel Watch',
     description: 'Water-resistant chronograph timepiece with brushed steel band.',
@@ -397,7 +397,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['42mm'],
     colors: ['Silver', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p23',
     name: 'Smart Fitness Watch Pro',
     description: 'AMOLED smartwatch with heart-rate monitor and GPS tracking.',
@@ -415,7 +415,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['41mm', '45mm'],
     colors: ['Black', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p24',
     name: 'Vintage Gold Dress Watch',
     description: 'Classic gold-tone dial watch with mesh bracelet.',
@@ -433,7 +433,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['34mm'],
     colors: ['Gold'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p25',
     name: 'Diver Automatic Watch',
     description: '200m water-resistant automatic watch with rotating bezel.',
@@ -451,7 +451,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['42mm', '44mm'],
     colors: ['Blue', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p26',
     name: 'Canvas Travel Backpack',
     description: 'Spacious laptop backpack with padded shoulder straps.',
@@ -469,7 +469,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['22L'],
     colors: ['Black', 'Grey'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p27',
     name: 'Leather Tote Handbag',
     description: 'Structured genuine leather tote with interior zip pocket.',
@@ -487,7 +487,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Brown', 'Black', 'Tan'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p28',
     name: 'Compact Crossbody Bag',
     description: 'Everyday crossbody sling bag with adjustable strap.',
@@ -505,7 +505,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Beige'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p29',
     name: 'Weekend Duffle Bag',
     description: 'Water-resistant gym and weekend travel duffle bag.',
@@ -523,7 +523,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40L'],
     colors: ['Navy', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p30',
     name: 'Leather Messenger Briefcase',
     description: 'Professional 15-inch laptop messenger bag in full-grain leather.',
@@ -541,7 +541,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['15 inch'],
     colors: ['Brown', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p31',
     name: 'Wireless Noise-Canceling Headphones',
     description: 'Over-ear Bluetooth headphones with 30-hour battery life.',
@@ -559,7 +559,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p32',
     name: 'True Wireless Earbuds',
     description: 'Compact in-ear Bluetooth earbuds with charging case.',
@@ -577,7 +577,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p33',
     name: 'Portable Bluetooth Speaker',
     description: 'Waterproof 360-degree wireless speaker with deep bass.',
@@ -595,7 +595,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Red', 'Blue'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p34',
     name: 'Mechanical Gaming Keyboard',
     description: 'Compact RGB backlit mechanical keyboard with tactile switches.',
@@ -613,7 +613,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['75%'],
     colors: ['Black', 'Grey'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p35',
     name: 'Ergonomic Wireless Mouse',
     description: 'Precision optical wireless mouse with multi-device pairing.',
@@ -631,7 +631,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Graphite', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p36',
     name: 'Mirrorless Digital Camera',
     description: '24MP compact mirrorless camera with 4K video recording.',
@@ -649,7 +649,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['Body + Lens'],
     colors: ['Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p37',
     name: 'Ultrabook Laptop 14"',
     description: 'Lightweight aluminum laptop with high-resolution display.',
@@ -667,7 +667,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['14 inch'],
     colors: ['Silver', 'Space Grey'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p38',
     name: 'Flagship Smartphone 5G',
     description: 'Edge-to-edge OLED display smartphone with triple-lens camera.',
@@ -685,7 +685,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['256GB', '512GB'],
     colors: ['Black', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p39',
     name: 'Polarized Aviator Sunglasses',
     description: 'UV400 metal-frame aviator sunglasses with polarized lenses.',
@@ -703,7 +703,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['58mm'],
     colors: ['Gold', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p40',
     name: 'Classic Wayfarer Sunglasses',
     description: 'Iconic acetate sunglasses for everyday sun protection.',
@@ -721,7 +721,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['54mm'],
     colors: ['Black', 'Tortoise'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p41',
     name: 'Bifold Leather Wallet',
     description: 'Slim RFID-blocking genuine leather bifold wallet.',
@@ -739,7 +739,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Brown', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p42',
     name: 'Baseball Cap Classic',
     description: 'Adjustable cotton twill baseball cap with curved brim.',
@@ -757,7 +757,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Navy', 'Beige'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p43',
     name: 'Full-Grain Leather Belt',
     description: 'Durable dress and casual belt with brushed nickel buckle.',
@@ -775,7 +775,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['32', '34', '36', '38'],
     colors: ['Brown', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p44',
     name: 'Eau de Parfum Signature',
     description: 'Long-lasting woody and citrus luxury fragrance 100ml.',
@@ -793,7 +793,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['50ml', '100ml'],
     colors: ['Clear'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p45',
     name: 'Hydrating Vitamin C Serum',
     description: 'Brightening daily facial serum for radiant skin.',
@@ -811,7 +811,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['30ml'],
     colors: ['Amber'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p46',
     name: 'Matte Velvet Lipstick',
     description: 'Richly pigmented long-wear matte lipstick.',
@@ -829,7 +829,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['3g'],
     colors: ['Red', 'Nude', 'Berry'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p47',
     name: 'Insulated Stainless Water Bottle',
     description: 'Double-wall vacuum insulated flask keeps drinks cold 24 hours.',
@@ -847,7 +847,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['750ml', '1L'],
     colors: ['Black', 'Blue', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p48',
     name: 'Ceramic Pour-Over Coffee Mug',
     description: 'Handcrafted matte ceramic mug for coffee and tea lovers.',
@@ -865,7 +865,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['350ml'],
     colors: ['White', 'Charcoal'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p49',
     name: 'Modern LED Desk Lamp',
     description: 'Dimmable minimalist LED desk lamp with USB charging port.',
@@ -883,7 +883,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p50',
     name: 'Non-Slip Yoga Mat',
     description: 'Eco-friendly 6mm cushioned yoga and pilates exercise mat.',
@@ -901,7 +901,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['183x61cm'],
     colors: ['Purple', 'Black', 'Blue'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p51',
     name: 'Nike Air Max 90',
     description: 'Classic visible Air cushioning sneaker with waffle outsole.',
@@ -919,7 +919,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43', '44'],
     colors: ['Red', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p52',
     name: 'Adidas Stan Smith',
     description: 'Clean court-style leather sneaker with perforated 3-stripes.',
@@ -937,7 +937,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['38', '39', '40', '41', '42'],
     colors: ['White', 'Green'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p53',
     name: 'Puma Suede Classic',
     description: 'Iconic low-profile suede sneaker with rubber cupsole.',
@@ -955,7 +955,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['39', '40', '41', '42'],
     colors: ['Black', 'Red'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p54',
     name: 'Reebok Club C 85',
     description: 'Soft leather tennis-inspired sneaker for retro styling.',
@@ -973,7 +973,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['36', '37', '38', '39', '40'],
     colors: ['White', 'Cream'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p55',
     name: 'Asics Gel-Kayano',
     description: 'Stability running shoe engineered for long-distance comfort.',
@@ -991,7 +991,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43'],
     colors: ['Blue', 'Grey'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p56',
     name: 'Suede Desert Boots',
     description: 'Soft suede chukka boots with crepe rubber sole.',
@@ -1009,7 +1009,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40', '41', '42', '43'],
     colors: ['Sand', 'Brown'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p57',
     name: 'Graphic Print Street Tee',
     description: 'Relaxed-fit cotton t-shirt with bold back graphic print.',
@@ -1027,7 +1027,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['White', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p58',
     name: 'Zip-Up Fleece Jacket',
     description: 'Cozy sherpa fleece zip jacket with stand collar.',
@@ -1045,7 +1045,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Cream', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p59',
     name: 'Tailored Wool Blazer',
     description: 'Single-breasted structured blazer for formal and office wear.',
@@ -1063,7 +1063,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Charcoal', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p60',
     name: 'Linen Relaxed Shirt',
     description: 'Breathable 100% linen long-sleeve shirt for warm days.',
@@ -1081,7 +1081,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['White', 'Olive', 'Beige'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p61',
     name: 'Cargo Utility Pants',
     description: 'Relaxed cotton twill cargo pants with multi-pocket design.',
@@ -1099,7 +1099,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['30', '32', '34', '36'],
     colors: ['Olive', 'Black', 'Khaki'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p62',
     name: 'Pleated Midi Skirt',
     description: 'Flowy satin pleated skirt with elastic waistband.',
@@ -1117,7 +1117,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['XS', 'S', 'M', 'L'],
     colors: ['Champagne', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p63',
     name: 'Puffer Down Vest',
     description: 'Lightweight insulated vest ideal for layering.',
@@ -1135,7 +1135,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Black', 'Olive'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p64',
     name: 'Cashmere Blend Cardigan',
     description: 'Soft button-front knit cardigan with ribbed cuffs.',
@@ -1153,7 +1153,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['XS', 'S', 'M', 'L'],
     colors: ['Beige', 'Grey'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p65',
     name: 'Slim Tapered Black Jeans',
     description: 'Stretch black denim jeans with clean modern silhouette.',
@@ -1171,7 +1171,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['30', '32', '34', '36'],
     colors: ['Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p66',
     name: 'Compression Running Tights',
     description: 'High-stretch supportive running leggings with phone pocket.',
@@ -1189,7 +1189,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['XS', 'S', 'M', 'L'],
     colors: ['Black', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p67',
     name: 'Minimalist Mesh Watch',
     description: 'Sleek black dial watch with stainless steel mesh strap.',
@@ -1207,7 +1207,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['40mm'],
     colors: ['Black', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p68',
     name: 'Sport Digital Watch',
     description: 'Shock-resistant digital watch with stopwatch and backlight.',
@@ -1225,7 +1225,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Olive'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p69',
     name: 'Rose Gold Quartz Watch',
     description: 'Elegant rose gold timepiece with mother-of-pearl dial.',
@@ -1243,7 +1243,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['36mm'],
     colors: ['Rose Gold'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p70',
     name: 'Pilot Leather Strap Watch',
     description: 'Aviation-inspired dial with luminous hands and brown strap.',
@@ -1261,7 +1261,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['42mm'],
     colors: ['Brown', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p71',
     name: 'Waterproof Roll-Top Backpack',
     description: 'Urban commuter roll-top bag with 16-inch laptop sleeve.',
@@ -1279,7 +1279,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['20L'],
     colors: ['Black', 'Green'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p72',
     name: 'Quilted Shoulder Bag',
     description: 'Chic quilted shoulder bag with gold chain strap.',
@@ -1297,7 +1297,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Cream'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p73',
     name: 'Nylon Everyday Waist Bag',
     description: 'Lightweight hands-free belt bag for travel and errands.',
@@ -1315,7 +1315,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['1L'],
     colors: ['Black', 'Beige', 'Pink'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p74',
     name: 'Studio Monitor Headphones',
     description: 'Wired closed-back studio headphones for crisp audio mixing.',
@@ -1333,7 +1333,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p75',
     name: 'Sport Wireless Earphones',
     description: 'Sweatproof Bluetooth earbuds with secure ear-hook fit.',
@@ -1351,7 +1351,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Blue'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p76',
     name: 'Mini Smart Speaker',
     description: 'Compact voice-controlled smart speaker for home automation.',
@@ -1369,7 +1369,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Chalk', 'Charcoal'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p77',
     name: 'Wireless Compact Keyboard',
     description: 'Slim Bluetooth keyboard compatible with laptop and tablet.',
@@ -1387,7 +1387,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['Compact'],
     colors: ['White', 'Dark Grey'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p78',
     name: 'Gaming Optical Mouse',
     description: 'Lightweight RGB wired gaming mouse with 16000 DPI sensor.',
@@ -1405,7 +1405,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p79',
     name: 'Instant Film Camera',
     description: 'Fun point-and-shoot instant camera with automatic exposure.',
@@ -1423,7 +1423,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['White', 'Blue', 'Pink'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p80',
     name: 'Tablet Pro 11"',
     description: 'High-refresh-rate tablet with stylus support for creatives.',
@@ -1441,7 +1441,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['128GB', '256GB'],
     colors: ['Space Grey', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p81',
     name: 'Round Retro Sunglasses',
     description: 'Lightweight round wire-frame sunglasses with UV protection.',
@@ -1459,7 +1459,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['50mm'],
     colors: ['Gold', 'Silver'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p82',
     name: 'Minimalist Card Holder',
     description: 'Ultra-slim leather card sleeve with 6 slots.',
@@ -1477,7 +1477,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Caramel', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p83',
     name: 'Knit Ribbed Beanie',
     description: 'Warm cuffed knit beanie for cold mornings.',
@@ -1495,7 +1495,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Black', 'Grey', 'Mustard'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p84',
     name: 'Braided Canvas Belt',
     description: 'Flexible woven belt with leather trim for casual wear.',
@@ -1513,7 +1513,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['M', 'L'],
     colors: ['Navy', 'Khaki'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p85',
     name: 'Fresh Citrus Cologne',
     description: 'Crisp bergamot and cedarwood everyday cologne 100ml.',
@@ -1531,7 +1531,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['100ml'],
     colors: ['Clear'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p86',
     name: 'Daily SPF 50 Sunscreen',
     description: 'Lightweight non-greasy broad-spectrum facial sunscreen.',
@@ -1549,7 +1549,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['50ml'],
     colors: ['White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p87',
     name: 'Moisturizing Lip Balm Set',
     description: 'Trio of nourishing shea butter lip balms.',
@@ -1567,7 +1567,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['3 Pack'],
     colors: ['Assorted'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p88',
     name: 'Travel Coffee Tumbler',
     description: 'Leak-proof insulated stainless tumbler for hot or iced drinks.',
@@ -1585,7 +1585,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['500ml'],
     colors: ['Black', 'White', 'Sage'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p89',
     name: 'Espresso Cup Set (4 pcs)',
     description: 'Double-walled ceramic espresso cups with matching saucers.',
@@ -1603,7 +1603,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['100ml'],
     colors: ['White', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p90',
     name: 'Ambient Table Lamp',
     description: 'Warm-glow bedside lamp with linen shade and wooden base.',
@@ -1621,7 +1621,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['One Size'],
     colors: ['Beige', 'Wood'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p91',
     name: 'Adjustable Dumbbell Set',
     description: 'Space-saving adjustable hand weights for home workouts.',
@@ -1639,7 +1639,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['20kg Pair'],
     colors: ['Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p92',
     name: 'Resistance Bands Kit',
     description: '5-level fabric resistance loop bands with carry pouch.',
@@ -1657,7 +1657,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['5 Pack'],
     colors: ['Multi'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p93',
     name: 'Nike Dunk Low Retro',
     description: 'Heritage basketball low-top sneaker in two-tone leather.',
@@ -1675,7 +1675,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['39', '40', '41', '42', '43'],
     colors: ['Black', 'White'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p94',
     name: 'Adidas Samba OG',
     description: 'Classic indoor soccer sneaker with gum rubber sole.',
@@ -1693,7 +1693,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['38', '39', '40', '41', '42'],
     colors: ['White', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p95',
     name: 'Slip-On Canvas Sneaker',
     description: 'Easy slip-on everyday canvas shoes with padded collar.',
@@ -1711,7 +1711,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['37', '38', '39', '40', '41', '42'],
     colors: ['Checkerboard', 'Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p96',
     name: 'Waterproof Rain Shell Jacket',
     description: 'Breathable seam-sealed hooded rain jacket for outdoor travel.',
@@ -1729,7 +1729,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Black', 'Yellow', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p97',
     name: 'Polo Pique Shirt',
     description: 'Classic breathable cotton pique polo with embroidered logo.',
@@ -1747,7 +1747,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['S', 'M', 'L', 'XL'],
     colors: ['Navy', 'White', 'Green'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p98',
     name: 'USB-C Fast Power Bank 20000mAh',
     description: 'High-capacity portable charger with 65W PD fast charging.',
@@ -1765,7 +1765,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['20000mAh'],
     colors: ['Black'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p99',
     name: 'Hard-Shell Carry-On Suitcase',
     description: 'Lightweight polycarbonate spinner luggage with TSA lock.',
@@ -1783,7 +1783,7 @@ final List<ProductModel> dummyProducts = [
     sizes: ['20 inch'],
     colors: ['Black', 'Silver', 'Navy'],
   ),
-  const ProductModel(
+  const Products(
     id: 'p100',
     name: 'Scented Soy Wax Candle',
     description: 'Hand-poured lavender and vanilla soy candle, 45-hour burn.',
