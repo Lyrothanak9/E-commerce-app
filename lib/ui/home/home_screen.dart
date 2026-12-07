@@ -17,6 +17,10 @@ class _HomeScreenState extends State<HomeScreen> {
   List<Products> _featured = [];
   List<Products> _allProducts = [];
 
+  Products? get _bannerProduct =>
+      _allProducts.where((p) => p.hasDiscount).firstOrNull ??
+      _featured.firstOrNull;
+
   @override
   void initState() {
     super.initState();
@@ -67,6 +71,8 @@ class _HomeScreenState extends State<HomeScreen> {
             _buildHeader(),
             SizedBox(height: 16,),
             _buildSearchBar(context),
+            SizedBox(height: 20,),
+            _buildBanner(context, product: _bannerProduct),
             SizedBox(height: 20,),
             _buildCategories(),
             SizedBox(height: 20,),
@@ -231,6 +237,231 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ),
       ],
+    );
+  }
+
+  Widget _buildBanner(BuildContext context, {required Products? product}) {
+    final primaryColor = Theme.of(context).primaryColor;
+    final gradientEndColor = Color.lerp(primaryColor, const Color.fromARGB(255, 3, 78, 241), 0.35)!;
+
+    return GestureDetector(
+      onTap: () {},
+      child: Container(
+        decoration: BoxDecoration(
+          color: primaryColor,
+          borderRadius: BorderRadius.circular(22),
+          boxShadow: [
+            BoxShadow(
+              color: primaryColor.withValues(alpha: 0.25),
+              blurRadius: 12,
+              offset: const Offset(0, 6),
+            ),
+          ],
+        ),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(22),
+          child: Stack(
+            children: [
+              // Diagonal Base Gradient
+              Positioned.fill(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topLeft,
+                      end: Alignment.bottomRight,
+                      colors: [
+                        primaryColor,
+                        gradientEndColor,
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+
+              // Top-right decorative circle
+              Positioned(
+                top: -36,
+                right: 22,
+                child: Container(
+                  width: 110,
+                  height: 110,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Colors.white.withValues(alpha: 0.10),
+                  ),
+                ),
+              ),
+
+              // Bottom-left decorative circle
+              Positioned(
+                bottom: -48,
+                left: 48,
+                child: Container(
+                  width: 110,
+                  height: 110,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Colors.white.withValues(alpha: 0.20),
+                  ),
+                ),
+              ),
+
+              // Scrim Overlay
+              Positioned.fill(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [
+                        const Color.fromARGB(155, 2, 6, 238).withValues(alpha: 0.04),
+                        const Color.fromARGB(123, 1, 21, 238).withValues(alpha: 0.18),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+
+              // Foreground Content
+              ConstrainedBox(
+                constraints: const BoxConstraints(minHeight: 180),
+                child: Padding(
+                  padding: const EdgeInsets.all(18),
+                  child: Row(
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 10,
+                                vertical: 4,
+                              ),
+                              decoration: BoxDecoration(
+                                color: Colors.white.withValues(alpha: 0.20),
+                                borderRadius: BorderRadius.circular(20),
+                              ),
+                              child: const Text(
+                                'Limited Time Deal',
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle(
+                                  color: Colors.white,
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                            ),
+                            const SizedBox(height: 8),
+                            const Text(
+                              'Discover New Arrivals',
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: 17,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            const Text(
+                              'Up to 50% OFF selected items',
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: Colors.white70,
+                                fontSize: 12,
+                              ),
+                            ),
+                            const SizedBox(height: 12),
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 14,
+                                vertical: 8,
+                              ),
+                              decoration: BoxDecoration(
+                                color: Colors.white,
+                                borderRadius: BorderRadius.circular(12),
+                              ),
+                              child: Text(
+                                'Shop Now',
+                                style: TextStyle(
+                                  color: primaryColor,
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.bold,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+
+                      // Product Image Slot inside Banner
+                      SizedBox(
+                        width: 140,
+                        height: 140,
+                        child: Container(
+                          decoration: BoxDecoration(
+                            color: Colors.white.withValues(alpha: 0.15),
+                            borderRadius: BorderRadius.circular(16),
+                          ),
+                          padding: const EdgeInsets.all(4),
+                          child: ClipRRect(
+                            borderRadius: BorderRadius.circular(12),
+                            child: _buildBannerProductImage(product),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildBannerProductImage(Products? product) {
+    final imagePath = product?.image.trim() ?? '';
+    if (imagePath.isEmpty) {
+      return const Center(
+        child: Icon(Icons.local_offer_outlined, color: Colors.white70, size: 40),
+      );
+    }
+
+    final isNetwork = imagePath.startsWith('http');
+
+    if (isNetwork) {
+      return Image.network(
+        imagePath,
+        fit: BoxFit.cover,
+        loadingBuilder: (context, child, loadingProgress) {
+          if (loadingProgress == null) return child;
+          return Center(
+            child: CircularProgressIndicator(
+              strokeWidth: 2,
+              color: Colors.white.withValues(alpha: 0.8),
+            ),
+          );
+        },
+        errorBuilder: (_, _, _) => const Center(
+          child: Icon(Icons.image_not_supported_outlined, color: Colors.white70, size: 36),
+        ),
+      );
+    }
+
+    return Image.asset(
+      imagePath,
+      fit: BoxFit.cover,
+      errorBuilder: (_, _, _) => const Center(
+        child: Icon(Icons.image_not_supported_outlined, color: Colors.white70, size: 36),
+      ),
     );
   }
 }
